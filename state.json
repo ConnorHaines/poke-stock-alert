@@ -12,8 +12,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-binder-collection": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-11-18T04:19:06+00:00",
-   "price": 37.99,
+   "last_change": "2026-11-28T19:54:19+00:00",
+   "price": 31.66,
    "product": "Binder Collection",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Binder Collection"
@@ -138,8 +138,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-poster-collection": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-11-25T11:34:27+00:00",
-   "price": 19.99,
+   "last_change": "2026-11-28T19:54:19+00:00",
+   "price": 16.66,
    "product": "Poster Collection",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Poster Collection"
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-11-28T10:38:17+00:00"
+ "updated": "2026-11-28T19:54:19+00:00"
 }
