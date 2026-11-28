@@ -12,7 +12,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-binder-collection": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-11-28T19:59:54+00:00",
+   "last_change": "2026-11-18T04:19:06+00:00",
    "price": 37.99,
    "product": "Binder Collection",
    "shop": "Magic Madhouse",
@@ -138,7 +138,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-poster-collection": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-11-28T19:59:54+00:00",
+   "last_change": "2026-11-25T11:34:27+00:00",
    "price": 19.99,
    "product": "Poster Collection",
    "shop": "Magic Madhouse",
@@ -925,8 +925,8 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 4,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Titan Cards": {
@@ -934,15 +934,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 5,
+   "fails": 6,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 4,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-11-28T20:58:15+00:00"
+ "updated": "2026-11-28T21:00:50+00:00"
 }
