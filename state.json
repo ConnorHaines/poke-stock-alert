@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-11-29T22:08:52+00:00",
+   "last_change": "2026-11-29T22:41:39+00:00",
    "price": 545.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -669,7 +669,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-night-umbreon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-11-29T22:08:52+00:00",
+   "last_change": "2026-11-29T22:41:39+00:00",
    "price": 545.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -933,15 +933,13 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 27,
-   "flagged": true,
-   "last_error": "Blocked: HTTP 429"
+   "fails": 0,
+   "flagged": false
   },
   "Zatu": {
-   "fails": 19,
-   "flagged": true,
-   "last_error": "Blocked: HTTP 429"
+   "fails": 0,
+   "flagged": false
   }
  },
- "updated": "2026-11-29T22:41:35+00:00"
+ "updated": "2026-11-29T22:41:45+00:00"
 }
