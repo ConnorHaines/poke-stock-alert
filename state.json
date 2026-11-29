@@ -660,8 +660,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-11-27T22:50:25+00:00",
-   "price": 546.0,
+   "last_change": "2026-11-29T22:08:52+00:00",
+   "price": 545.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokemon TCG 30th Anniversary Ultra Premium Collection - Day/Espeon"
@@ -669,8 +669,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-night-umbreon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-11-27T22:50:25+00:00",
-   "price": 546.0,
+   "last_change": "2026-11-29T22:08:52+00:00",
+   "price": 545.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Anniversary Ultra-Premium Collection — Night (Umbreon)"
@@ -925,7 +925,7 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 7,
+   "fails": 12,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
@@ -934,15 +934,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 6,
+   "fails": 11,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 5,
+   "fails": 8,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-11-29T21:59:06+00:00"
+ "updated": "2026-11-29T22:08:52+00:00"
 }
