@@ -577,9 +577,9 @@
    "title": "Pokemon - 30th Celebration - Mini Tin - Day - Pikachu"
   },
   "https://totalcards.net/products/pokemon-30th-celebration-poster-collection": {
-   "alertable": false,
-   "available": false,
-   "last_change": "2026-10-29T14:33:17+00:00",
+   "alertable": true,
+   "available": true,
+   "last_change": "2026-11-30T16:53:09+00:00",
    "price": 20.79,
    "product": "Poster Collection",
    "shop": "Total Cards",
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-11-30T16:06:30+00:00"
+ "updated": "2026-11-30T16:53:09+00:00"
 }
