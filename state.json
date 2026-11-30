@@ -933,9 +933,8 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 26,
-   "flagged": true,
-   "last_error": "Blocked: HTTP 429"
+   "fails": 0,
+   "flagged": false
   },
   "Zatu": {
    "fails": 19,
@@ -943,5 +942,5 @@
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-11-30T14:09:12+00:00"
+ "updated": "2026-11-30T14:16:16+00:00"
 }
