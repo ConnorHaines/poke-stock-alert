@@ -433,10 +433,10 @@
    "title": "Pokemon - 30th Celebration - Booster Pack"
   },
   "https://totalcards.net/products/pokemon-30th-celebration-ditto-premium-collection": {
-   "alertable": false,
-   "available": false,
-   "last_change": "2026-10-29T14:33:17+00:00",
-   "price": 0.0,
+   "alertable": true,
+   "available": true,
+   "last_change": "2026-11-30T16:54:50+00:00",
+   "price": 49.96,
    "product": "Ditto Premium Collection",
    "shop": "Total Cards",
    "title": "Pokemon - 30th Celebration - Ditto Premium Collection"
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-11-30T16:53:09+00:00"
+ "updated": "2026-11-30T16:54:50+00:00"
 }
