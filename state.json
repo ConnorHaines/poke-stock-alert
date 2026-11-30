@@ -435,7 +435,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-ditto-premium-collection": {
    "alertable": true,
    "available": true,
-   "last_change": "2026-11-30T16:54:50+00:00",
+   "last_change": "2026-11-30T17:01:45+00:00",
    "price": 49.96,
    "product": "Ditto Premium Collection",
    "shop": "Total Cards",
@@ -579,7 +579,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-poster-collection": {
    "alertable": true,
    "available": true,
-   "last_change": "2026-11-30T16:53:09+00:00",
+   "last_change": "2026-11-30T17:01:45+00:00",
    "price": 20.79,
    "product": "Poster Collection",
    "shop": "Total Cards",
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-11-30T16:54:50+00:00"
+ "updated": "2026-11-30T17:01:45+00:00"
 }
