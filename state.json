@@ -183,7 +183,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-tin-sylveon-ex": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-01T20:37:42+00:00",
+   "last_change": "2026-11-27T11:04:19+00:00",
    "price": 21.99,
    "product": "ex Tin",
    "shop": "Magic Madhouse",
@@ -925,8 +925,8 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 4,
-   "flagged": false,
+   "fails": 6,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Titan Cards": {
@@ -934,15 +934,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 5,
+   "fails": 7,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 3,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-01T21:35:02+00:00"
+ "updated": "2026-12-01T21:39:39+00:00"
 }
