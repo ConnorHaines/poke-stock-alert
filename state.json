@@ -856,18 +856,18 @@
    "title": "Pokemon TCG: 30th Celebration - Poster Collection"
   },
   "https://www.zatu.co.uk/products/pokemon-tcg-battle-deck-30th-celebration-victini": {
-   "alertable": false,
-   "available": false,
-   "last_change": "2026-11-27T21:01:17+00:00",
+   "alertable": true,
+   "available": true,
+   "last_change": "2026-12-02T14:33:08+00:00",
    "price": 19.99,
    "product": "Battle Deck",
    "shop": "Zatu",
    "title": "Pokémon TCG: Battle Deck- 30th Celebration - Victini"
   },
   "https://www.zatu.co.uk/products/pokemon-tcg-battle-deck-30th-celebration-zeraora": {
-   "alertable": false,
-   "available": false,
-   "last_change": "2026-11-27T21:01:17+00:00",
+   "alertable": true,
+   "available": true,
+   "last_change": "2026-12-02T14:33:08+00:00",
    "price": 19.99,
    "product": "Battle Deck",
    "shop": "Zatu",
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-02T14:07:09+00:00"
+ "updated": "2026-12-02T14:33:08+00:00"
 }
