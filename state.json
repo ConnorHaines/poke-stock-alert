@@ -921,8 +921,9 @@
  },
  "shops": {
   "Magic Madhouse": {
-   "fails": 0,
-   "flagged": false
+   "fails": 1,
+   "flagged": false,
+   "last_error": "TimeoutError: The read operation timed out"
   },
   "Obsidia TCG": {
    "fails": 0,
@@ -937,9 +938,10 @@
    "flagged": false
   },
   "Zatu": {
-   "fails": 0,
-   "flagged": false
+   "fails": 1,
+   "flagged": false,
+   "last_error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
   }
  },
- "updated": "2026-12-02T13:06:57+00:00"
+ "updated": "2026-12-02T13:33:18+00:00"
 }
