@@ -30,8 +30,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-elite-trainer-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-11-14T14:50:20+00:00",
-   "price": 49.99,
+   "last_change": "2026-12-03T16:08:28+00:00",
+   "price": 41.66,
    "product": "Elite Trainer Box",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Elite Trainer Box"
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-03T14:37:33+00:00"
+ "updated": "2026-12-03T16:08:28+00:00"
 }
