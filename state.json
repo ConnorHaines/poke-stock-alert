@@ -30,8 +30,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-elite-trainer-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-03T16:08:28+00:00",
-   "price": 41.66,
+   "last_change": "2026-12-03T16:13:44+00:00",
+   "price": 49.99,
    "product": "Elite Trainer Box",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Elite Trainer Box"
@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-03T14:37:33+00:00",
+   "last_change": "2026-12-03T14:07:38+00:00",
    "price": 540.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -669,7 +669,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-night-umbreon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-03T14:37:33+00:00",
+   "last_change": "2026-12-03T14:07:38+00:00",
    "price": 540.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -696,7 +696,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-espeon-umbreon-battle-deck-bundle": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-03T14:37:33+00:00",
+   "last_change": "2026-12-03T14:07:38+00:00",
    "price": 81.0,
    "product": "Battle Deck",
    "shop": "Titan Cards",
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-03T16:08:28+00:00"
+ "updated": "2026-12-03T16:13:44+00:00"
 }
