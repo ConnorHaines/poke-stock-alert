@@ -849,8 +849,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-poster-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-03T18:18:22+00:00",
-   "price": 34.99,
+   "last_change": "2026-12-04T10:04:36+00:00",
+   "price": 29.99,
    "product": "Poster Collection",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Poster Collection"
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-04T06:12:27+00:00"
+ "updated": "2026-12-04T10:04:36+00:00"
 }
