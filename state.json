@@ -660,8 +660,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-04T19:01:19+00:00",
-   "price": 541.0,
+   "last_change": "2026-12-06T02:11:56+00:00",
+   "price": 770.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokemon TCG 30th Anniversary Ultra Premium Collection - Day/Espeon"
@@ -696,8 +696,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-espeon-umbreon-battle-deck-bundle": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-04T14:24:46+00:00",
-   "price": 82.0,
+   "last_change": "2026-12-06T02:11:56+00:00",
+   "price": 116.0,
    "product": "Battle Deck",
    "shop": "Titan Cards",
    "title": "Pokémon TCG 30th Celebration Espeon & Umbreon Battle Deck Bundle – 2 Decks, One of Each – Brand New"
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-05T19:45:59+00:00"
+ "updated": "2026-12-06T02:11:56+00:00"
 }
