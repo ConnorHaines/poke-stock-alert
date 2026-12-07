@@ -21,8 +21,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-booster-pack": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-06T19:01:52+00:00",
-   "price": 6.95,
+   "last_change": "2026-12-07T07:51:09+00:00",
+   "price": null,
    "product": "Booster Pack",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Booster Pack"
@@ -129,8 +129,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-mini-tin-night-zapdos": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-10-29T14:34:14+00:00",
-   "price": 12.99,
+   "last_change": "2026-12-07T07:51:09+00:00",
+   "price": null,
    "product": "Mini Tin",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Mini Tin Night - Zapdos"
@@ -174,8 +174,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-tin-greninja-ex": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-11-28T10:38:17+00:00",
-   "price": 21.99,
+   "last_change": "2026-12-07T07:51:09+00:00",
+   "price": null,
    "product": "ex Tin",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Tin Greninja ex"
@@ -921,12 +921,11 @@
  },
  "shops": {
   "Magic Madhouse": {
-   "fails": 1,
-   "flagged": false,
-   "last_error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "fails": 0,
+   "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 7,
+   "fails": 9,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
@@ -935,15 +934,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 6,
+   "fails": 9,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 5,
+   "fails": 6,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-07T07:46:37+00:00"
+ "updated": "2026-12-07T07:51:09+00:00"
 }
