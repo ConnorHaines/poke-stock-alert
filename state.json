@@ -921,11 +921,12 @@
  },
  "shops": {
   "Magic Madhouse": {
-   "fails": 0,
-   "flagged": false
+   "fails": 1,
+   "flagged": false,
+   "last_error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "Obsidia TCG": {
-   "fails": 5,
+   "fails": 7,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
@@ -934,15 +935,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 4,
-   "flagged": false,
+   "fails": 6,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 3,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-07T07:41:54+00:00"
+ "updated": "2026-12-07T07:46:37+00:00"
 }
