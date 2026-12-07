@@ -280,9 +280,9 @@
    "title": "Pokemon TCG: 30th Celebration - Figure Collection Mew"
   },
   "https://obsidia-tcg.store/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
-   "alertable": true,
-   "available": true,
-   "last_change": "2026-11-06T09:52:23+00:00",
+   "alertable": false,
+   "available": false,
+   "last_change": "2026-12-07T16:05:43+00:00",
    "price": 29.95,
    "product": "Figure Collection",
    "shop": "Obsidia TCG",
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-07T10:16:42+00:00"
+ "updated": "2026-12-07T16:05:43+00:00"
 }
