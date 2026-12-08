@@ -876,7 +876,7 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-ditto-premium-collection-30th-celebration": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-08T09:06:38+00:00",
+   "last_change": "2026-12-08T09:53:53+00:00",
    "price": 69.99,
    "product": "Ditto Premium Collection",
    "shop": "Zatu",
@@ -941,5 +941,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-08T09:06:38+00:00"
+ "updated": "2026-12-08T09:53:53+00:00"
 }
