@@ -650,18 +650,18 @@
   },
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
-   "available": false,
-   "last_change": "2026-11-17T03:29:59+00:00",
-   "price": 193.0,
+   "available": true,
+   "last_change": "2026-12-10T14:53:06+00:00",
+   "price": 190.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Anniversary Elite Trainer Box"
   },
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
-   "available": false,
-   "last_change": "2026-12-06T22:42:28+00:00",
-   "price": 541.0,
+   "available": true,
+   "last_change": "2026-12-10T14:53:06+00:00",
+   "price": 542.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokemon TCG 30th Anniversary Ultra Premium Collection - Day/Espeon"
@@ -737,6 +737,15 @@
    "product": "Mini Tin display (10)",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Celebration Mini Tins — Sealed Display / CDU (10 Tins)"
+  },
+  "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-poster-collection": {
+   "alertable": false,
+   "available": true,
+   "last_change": "2026-12-10T14:53:06+00:00",
+   "price": 68.0,
+   "product": "Poster Collection",
+   "shop": "Titan Cards",
+   "title": "Pokémon TCG 30th Celebration Poster Collection"
   },
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-2-pack-blister": {
    "alertable": false,
@@ -941,5 +950,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-09T21:36:05+00:00"
+ "updated": "2026-12-10T14:53:06+00:00"
 }
