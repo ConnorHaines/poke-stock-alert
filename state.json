@@ -426,7 +426,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-booster-pack": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T20:24:05+00:00",
+   "last_change": "2026-12-11T20:26:02+00:00",
    "price": 9.96,
    "product": "Booster Pack",
    "shop": "Total Cards",
@@ -950,5 +950,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-11T20:24:05+00:00"
+ "updated": "2026-12-11T20:26:02+00:00"
 }
