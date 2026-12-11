@@ -651,7 +651,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-11T03:55:44+00:00",
+   "last_change": "2026-12-11T03:08:11+00:00",
    "price": 188.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-11T04:08:08+00:00",
+   "last_change": "2026-12-11T04:50:33+00:00",
    "price": 537.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -950,5 +950,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-11T04:50:31+00:00"
+ "updated": "2026-12-11T04:50:41+00:00"
 }
