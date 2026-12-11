@@ -660,8 +660,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-11T14:57:22+00:00",
-   "price": 539.0,
+   "last_change": "2026-12-11T15:08:19+00:00",
+   "price": 538.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokemon TCG 30th Anniversary Ultra Premium Collection - Day/Espeon"
@@ -934,8 +934,8 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 4,
-   "flagged": false,
+   "fails": 7,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Titan Cards": {
@@ -943,15 +943,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 5,
+   "fails": 7,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 3,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-11T15:05:33+00:00"
+ "updated": "2026-12-11T15:10:14+00:00"
 }
