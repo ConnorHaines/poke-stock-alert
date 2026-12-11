@@ -651,7 +651,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-11T01:10:39+00:00",
+   "last_change": "2026-12-11T01:08:55+00:00",
    "price": 189.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
@@ -934,7 +934,7 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 5,
+   "fails": 7,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
@@ -943,15 +943,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 4,
-   "flagged": false,
+   "fails": 6,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 3,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-11T02:14:34+00:00"
+ "updated": "2026-12-11T02:18:37+00:00"
 }
