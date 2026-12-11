@@ -3,7 +3,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-2-pack-blister-eevee": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T16:10:05+00:00",
+   "last_change": "2026-11-01T01:03:46+00:00",
    "price": 9.99,
    "product": "2-Pack Blister",
    "shop": "Magic Madhouse",
@@ -39,7 +39,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-greninja-ex-collection-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T16:03:41+00:00",
+   "last_change": "2026-11-15T16:45:35+00:00",
    "price": 21.99,
    "product": "ex Box",
    "shop": "Magic Madhouse",
@@ -93,7 +93,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-mini-tin-night-greninja": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T16:10:05+00:00",
+   "last_change": "2026-11-18T10:26:47+00:00",
    "price": 12.99,
    "product": "Mini Tin",
    "shop": "Magic Madhouse",
@@ -111,7 +111,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-mini-tin-night-pikachu": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T16:10:05+00:00",
+   "last_change": "2026-11-17T16:03:43+00:00",
    "price": 12.99,
    "product": "Mini Tin",
    "shop": "Magic Madhouse",
@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-11T15:51:57+00:00",
+   "last_change": "2026-12-11T15:08:19+00:00",
    "price": 538.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -950,5 +950,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-11T16:46:35+00:00"
+ "updated": "2026-12-11T16:46:43+00:00"
 }
