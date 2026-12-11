@@ -3,8 +3,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-2-pack-blister-eevee": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T16:03:41+00:00",
-   "price": 8.32,
+   "last_change": "2026-12-11T16:10:05+00:00",
+   "price": 9.99,
    "product": "2-Pack Blister",
    "shop": "Magic Madhouse",
    "title": "30th Celebration 2 Pack Blister - Eevee"
@@ -93,8 +93,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-mini-tin-night-greninja": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T16:03:41+00:00",
-   "price": 10.82,
+   "last_change": "2026-12-11T16:10:05+00:00",
+   "price": 12.99,
    "product": "Mini Tin",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Mini Tin Night - Greninja"
@@ -111,8 +111,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-mini-tin-night-pikachu": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-11T16:03:41+00:00",
-   "price": 10.82,
+   "last_change": "2026-12-11T16:10:05+00:00",
+   "price": 12.99,
    "product": "Mini Tin",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Mini Tin Night - Pikachu"
@@ -950,5 +950,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-11T16:03:41+00:00"
+ "updated": "2026-12-11T16:10:05+00:00"
 }
