@@ -934,9 +934,8 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 10,
-   "flagged": true,
-   "last_error": "Blocked: HTTP 429"
+   "fails": 0,
+   "flagged": false
   },
   "Titan Cards": {
    "fails": 0,
@@ -953,5 +952,5 @@
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-14T03:13:37+00:00"
+ "updated": "2026-12-14T05:03:47+00:00"
 }
