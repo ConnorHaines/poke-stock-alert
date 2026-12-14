@@ -893,8 +893,8 @@
   },
   "https://www.zatu.co.uk/products/pokemon-tcg-figure-collection-mew-30th-celebration": {
    "alertable": false,
-   "available": false,
-   "last_change": "2026-12-08T13:32:57+00:00",
+   "available": true,
+   "last_change": "2026-12-14T12:43:57+00:00",
    "price": 69.99,
    "product": "Figure Collection",
    "shop": "Zatu",
@@ -902,8 +902,8 @@
   },
   "https://www.zatu.co.uk/products/pokemon-tcg-figure-collection-mewtwo-30th-celebration": {
    "alertable": false,
-   "available": false,
-   "last_change": "2026-12-08T13:32:57+00:00",
+   "available": true,
+   "last_change": "2026-12-14T12:43:57+00:00",
    "price": 69.99,
    "product": "Figure Collection",
    "shop": "Zatu",
@@ -950,5 +950,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-14T12:25:40+00:00"
+ "updated": "2026-12-14T12:43:57+00:00"
 }
