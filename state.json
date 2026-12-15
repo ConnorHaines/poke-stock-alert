@@ -943,8 +943,8 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 2,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Titan Cards": {
@@ -952,15 +952,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 2,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 2,
+   "fails": 3,
    "flagged": false,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-15T16:05:53+00:00"
+ "updated": "2026-12-15T16:11:09+00:00"
 }
