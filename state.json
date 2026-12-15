@@ -660,8 +660,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-15T16:01:22+00:00",
-   "price": 535.0,
+   "last_change": "2026-12-15T18:07:56+00:00",
+   "price": 536.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokemon TCG 30th Anniversary Ultra Premium Collection - Day/Espeon"
@@ -723,8 +723,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-14T17:57:30+00:00",
-   "price": 107.0,
+   "last_change": "2026-12-15T18:07:56+00:00",
+   "price": 108.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Celebration Figure Collection — Mew"
@@ -732,8 +732,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-14T17:57:30+00:00",
-   "price": 107.0,
+   "last_change": "2026-12-15T18:07:56+00:00",
+   "price": 108.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: Figure Collection — Mewtwo — 30th Celebration"
@@ -959,5 +959,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-15T17:50:06+00:00"
+ "updated": "2026-12-15T18:07:56+00:00"
 }
