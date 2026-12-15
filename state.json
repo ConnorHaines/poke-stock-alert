@@ -651,7 +651,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-15T07:09:05+00:00",
+   "last_change": "2026-12-15T07:44:15+00:00",
    "price": 187.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
@@ -953,5 +953,5 @@
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-15T07:09:05+00:00"
+ "updated": "2026-12-15T07:44:15+00:00"
 }
