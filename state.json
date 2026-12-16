@@ -651,7 +651,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-16T11:07:09+00:00",
+   "last_change": "2026-12-16T11:10:25+00:00",
    "price": 186.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-16T12:09:11+00:00",
+   "last_change": "2026-12-16T13:00:49+00:00",
    "price": 531.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -687,7 +687,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-binder-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-16T11:07:09+00:00",
+   "last_change": "2026-12-16T11:10:25+00:00",
    "price": 93.0,
    "product": "Binder Collection",
    "shop": "Titan Cards",
@@ -777,7 +777,7 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-greninja-ex-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-16T12:50:07+00:00",
+   "last_change": "2026-12-16T13:00:57+00:00",
    "price": 34.99,
    "product": "ex Box",
    "shop": "Zatu",
@@ -968,5 +968,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-16T13:00:46+00:00"
+ "updated": "2026-12-16T13:00:57+00:00"
 }
