@@ -255,7 +255,7 @@
   "https://obsidia-tcg.store/products/pokemon-tcg-30th-celebration-ditto-premium-collection": {
    "alertable": true,
    "available": true,
-   "last_change": "2026-12-16T09:21:31+00:00",
+   "last_change": "2026-12-16T09:11:45+00:00",
    "price": 39.99,
    "product": "Ditto Premium Collection",
    "shop": "Obsidia TCG",
@@ -651,8 +651,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-16T02:03:53+00:00",
-   "price": 187.0,
+   "last_change": "2026-12-16T11:07:09+00:00",
+   "price": 186.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Anniversary Elite Trainer Box"
@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-16T08:07:46+00:00",
+   "last_change": "2026-12-16T08:26:30+00:00",
    "price": 532.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -687,8 +687,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-binder-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-16T10:16:24+00:00",
-   "price": 94.0,
+   "last_change": "2026-12-16T11:07:09+00:00",
+   "price": 93.0,
    "product": "Binder Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG 30th Celebration Binder Collection"
@@ -959,5 +959,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-16T10:16:24+00:00"
+ "updated": "2026-12-16T11:07:09+00:00"
 }
