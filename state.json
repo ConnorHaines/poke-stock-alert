@@ -774,6 +774,15 @@
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Elite Trainer Box"
   },
+  "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-greninja-ex-box": {
+   "alertable": false,
+   "available": true,
+   "last_change": "2026-12-16T12:50:07+00:00",
+   "price": 34.99,
+   "product": "ex Box",
+   "shop": "Zatu",
+   "title": "Pokemon TCG: 30th Celebration - Greninja ex Box"
+  },
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-mini-tin-espeon": {
    "alertable": false,
    "available": true,
@@ -959,5 +968,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-16T12:38:24+00:00"
+ "updated": "2026-12-16T12:50:07+00:00"
 }
