@@ -174,8 +174,8 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-tin-greninja-ex": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-07T08:04:21+00:00",
-   "price": 21.99,
+   "last_change": "2026-12-17T20:01:40+00:00",
+   "price": 18.32,
    "product": "ex Tin",
    "shop": "Magic Madhouse",
    "title": "30th Celebration Tin Greninja ex"
@@ -989,5 +989,5 @@
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-17T19:16:56+00:00"
+ "updated": "2026-12-17T20:01:40+00:00"
 }
