@@ -882,6 +882,15 @@
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Poster Collection"
   },
+  "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-sylveon-ex-box": {
+   "alertable": false,
+   "available": false,
+   "last_change": "2026-12-17T12:47:34+00:00",
+   "price": 34.99,
+   "product": "ex Box",
+   "shop": "Zatu",
+   "title": "Pokemon TCG: 30th Celebration - Sylveon ex Box"
+  },
   "https://www.zatu.co.uk/products/pokemon-tcg-battle-deck-30th-celebration-victini": {
    "alertable": false,
    "available": false,
@@ -968,5 +977,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-17T12:08:28+00:00"
+ "updated": "2026-12-17T12:47:34+00:00"
 }
