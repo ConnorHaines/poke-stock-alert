@@ -452,8 +452,8 @@
   },
   "https://totalcards.net/products/pokemon-30th-celebration-figure-collection-mew": {
    "alertable": false,
-   "available": true,
-   "last_change": "2026-12-17T14:31:44+00:00",
+   "available": false,
+   "last_change": "2026-12-17T16:42:15+00:00",
    "price": 41.63,
    "product": "Figure Collection",
    "shop": "Total Cards",
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-17T16:36:38+00:00"
+ "updated": "2026-12-17T16:42:15+00:00"
 }
