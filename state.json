@@ -426,7 +426,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-booster-pack": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T13:52:09+00:00",
+   "last_change": "2026-12-17T14:40:22+00:00",
    "price": 9.96,
    "product": "Booster Pack",
    "shop": "Total Cards",
@@ -453,7 +453,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T14:31:44+00:00",
+   "last_change": "2026-12-17T14:40:22+00:00",
    "price": 41.63,
    "product": "Figure Collection",
    "shop": "Total Cards",
@@ -462,7 +462,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-figure-collection-mewtwo": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-17T14:16:22+00:00",
+   "last_change": "2026-12-17T14:40:22+00:00",
    "price": 41.63,
    "product": "Figure Collection",
    "shop": "Total Cards",
@@ -977,5 +977,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-17T14:31:44+00:00"
+ "updated": "2026-12-17T14:40:22+00:00"
 }
