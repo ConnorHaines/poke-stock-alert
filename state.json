@@ -444,7 +444,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T16:36:38+00:00",
+   "last_change": "2026-12-17T17:26:42+00:00",
    "price": 91.63,
    "product": "Elite Trainer Box",
    "shop": "Total Cards",
@@ -453,7 +453,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-17T16:42:15+00:00",
+   "last_change": "2026-12-17T17:26:42+00:00",
    "price": 41.63,
    "product": "Figure Collection",
    "shop": "Total Cards",
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-17T17:07:39+00:00"
+ "updated": "2026-12-17T17:26:42+00:00"
 }
