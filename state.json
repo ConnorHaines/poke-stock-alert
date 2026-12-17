@@ -183,7 +183,7 @@
   "https://magicmadhouse.co.uk/pokemon-30th-celebration-tin-sylveon-ex": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-17T18:07:30+00:00",
+   "last_change": "2026-11-27T11:04:19+00:00",
    "price": 21.99,
    "product": "ex Tin",
    "shop": "Magic Madhouse",
@@ -443,8 +443,8 @@
   },
   "https://totalcards.net/products/pokemon-30th-celebration-elite-trainer-box": {
    "alertable": false,
-   "available": false,
-   "last_change": "2026-12-17T18:04:45+00:00",
+   "available": true,
+   "last_change": "2026-12-17T16:36:38+00:00",
    "price": 91.63,
    "product": "Elite Trainer Box",
    "shop": "Total Cards",
@@ -453,7 +453,7 @@
   "https://totalcards.net/products/pokemon-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-17T17:26:42+00:00",
+   "last_change": "2026-12-17T16:42:15+00:00",
    "price": 41.63,
    "product": "Figure Collection",
    "shop": "Total Cards",
@@ -651,7 +651,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T17:26:43+00:00",
+   "last_change": "2026-12-17T17:07:39+00:00",
    "price": 187.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T17:26:43+00:00",
+   "last_change": "2026-12-17T17:07:39+00:00",
    "price": 532.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -696,7 +696,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-binder-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T17:26:43+00:00",
+   "last_change": "2026-12-17T17:07:39+00:00",
    "price": 94.0,
    "product": "Binder Collection",
    "shop": "Titan Cards",
@@ -970,8 +970,8 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 4,
-   "flagged": false,
+   "fails": 7,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Titan Cards": {
@@ -979,15 +979,15 @@
    "flagged": false
   },
   "Total Cards": {
-   "fails": 5,
+   "fails": 7,
    "flagged": true,
    "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 3,
-   "flagged": false,
+   "fails": 5,
+   "flagged": true,
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-17T18:30:47+00:00"
+ "updated": "2026-12-17T18:36:01+00:00"
 }
