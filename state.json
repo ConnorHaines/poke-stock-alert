@@ -443,8 +443,8 @@
   },
   "https://totalcards.net/products/pokemon-30th-celebration-elite-trainer-box": {
    "alertable": false,
-   "available": true,
-   "last_change": "2026-12-17T17:26:42+00:00",
+   "available": false,
+   "last_change": "2026-12-17T18:04:45+00:00",
    "price": 91.63,
    "product": "Elite Trainer Box",
    "shop": "Total Cards",
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-17T18:01:53+00:00"
+ "updated": "2026-12-17T18:04:45+00:00"
 }
