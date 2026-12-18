@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-18T07:06:33+00:00",
+   "last_change": "2026-12-18T07:15:36+00:00",
    "price": 534.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-18T07:06:33+00:00"
+ "updated": "2026-12-18T07:15:36+00:00"
 }
