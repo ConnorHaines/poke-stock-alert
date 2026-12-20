@@ -363,7 +363,7 @@
   "https://obsidia-tcg.store/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-20T12:45:11+00:00",
+   "last_change": "2026-12-20T13:23:18+00:00",
    "price": 179.99,
    "product": "Ultra-Premium Collection",
    "shop": "Obsidia TCG",
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-20T13:08:49+00:00"
+ "updated": "2026-12-20T13:23:18+00:00"
 }
