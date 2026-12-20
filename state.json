@@ -651,8 +651,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-elite-trainer-box": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-20T17:07:02+00:00",
-   "price": 187.0,
+   "last_change": "2026-12-20T17:59:00+00:00",
+   "price": 269.0,
    "product": "Elite Trainer Box",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Anniversary Elite Trainer Box"
@@ -660,8 +660,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-18T22:00:53+00:00",
-   "price": 532.0,
+   "last_change": "2026-12-20T17:59:00+00:00",
+   "price": 767.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokemon TCG 30th Anniversary Ultra Premium Collection - Day/Espeon"
@@ -678,8 +678,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-celebration-english-booster-pack-5-cards": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T15:36:23+00:00",
-   "price": 12.0,
+   "last_change": "2026-12-20T17:59:00+00:00",
+   "price": 17.0,
    "product": "Booster Pack",
    "shop": "Titan Cards",
    "title": "Pokémon 30th Celebration English Booster Pack (5 Cards)"
@@ -696,8 +696,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-binder-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-20T17:07:02+00:00",
-   "price": 94.0,
+   "last_change": "2026-12-20T17:59:00+00:00",
+   "price": 135.0,
    "product": "Binder Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG 30th Celebration Binder Collection"
@@ -732,8 +732,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T16:07:17+00:00",
-   "price": 107.0,
+   "last_change": "2026-12-20T17:59:00+00:00",
+   "price": 154.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Celebration Figure Collection — Mew"
@@ -741,8 +741,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-17T16:07:17+00:00",
-   "price": 107.0,
+   "last_change": "2026-12-20T17:59:00+00:00",
+   "price": 154.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: Figure Collection — Mewtwo — 30th Celebration"
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-20T17:07:02+00:00"
+ "updated": "2026-12-20T17:59:00+00:00"
 }
