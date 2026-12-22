@@ -406,9 +406,9 @@
    "title": "Pokemon - 30th Celebration - 30th Celebration Battle Deck - Umbreon ex"
   },
   "https://totalcards.net/products/pokemon-30th-celebration-binder-collection": {
-   "alertable": true,
-   "available": true,
-   "last_change": "2026-12-14T16:06:05+00:00",
+   "alertable": false,
+   "available": false,
+   "last_change": "2026-12-22T10:19:28+00:00",
    "price": 41.63,
    "product": "Binder Collection",
    "shop": "Total Cards",
@@ -989,5 +989,5 @@
    "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-22T09:47:59+00:00"
+ "updated": "2026-12-22T10:19:28+00:00"
 }
