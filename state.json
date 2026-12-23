@@ -732,7 +732,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-23T17:08:24+00:00",
+   "last_change": "2026-12-23T17:27:58+00:00",
    "price": 107.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
@@ -741,7 +741,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-23T17:08:24+00:00",
+   "last_change": "2026-12-23T17:27:58+00:00",
    "price": 107.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
@@ -970,21 +970,24 @@
    "flagged": false
   },
   "Obsidia TCG": {
-   "fails": 0,
-   "flagged": false
+   "fails": 1,
+   "flagged": false,
+   "last_error": "Blocked: HTTP 429"
   },
   "Titan Cards": {
    "fails": 0,
    "flagged": false
   },
   "Total Cards": {
-   "fails": 0,
-   "flagged": false
+   "fails": 1,
+   "flagged": false,
+   "last_error": "Blocked: HTTP 429"
   },
   "Zatu": {
-   "fails": 0,
-   "flagged": false
+   "fails": 1,
+   "flagged": false,
+   "last_error": "Blocked: HTTP 429"
   }
  },
- "updated": "2026-12-23T17:08:24+00:00"
+ "updated": "2026-12-23T17:27:58+00:00"
 }
