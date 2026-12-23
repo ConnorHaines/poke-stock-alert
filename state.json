@@ -777,8 +777,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-elite-trainer-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-23T12:52:15+00:00",
-   "price": 139.58,
+   "last_change": "2026-12-23T13:07:45+00:00",
+   "price": 139.6,
    "product": "Elite Trainer Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Elite Trainer Box"
@@ -786,8 +786,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-greninja-ex-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-23T12:52:15+00:00",
-   "price": 37.57,
+   "last_change": "2026-12-23T13:07:45+00:00",
+   "price": 37.58,
    "product": "ex Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Greninja ex Box"
@@ -894,8 +894,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-sylveon-ex-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-23T12:52:15+00:00",
-   "price": 37.57,
+   "last_change": "2026-12-23T13:07:45+00:00",
+   "price": 37.58,
    "product": "ex Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Sylveon ex Box"
@@ -948,8 +948,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-ultra-premium-collection-day-30th-celebration": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-23T12:52:15+00:00",
-   "price": 182.54,
+   "last_change": "2026-12-23T13:07:45+00:00",
+   "price": 182.56,
    "product": "Ultra-Premium Collection",
    "shop": "Zatu",
    "title": "Pokémon TCG: Ultra Premium Collection - Day 30th Celebration"
@@ -957,8 +957,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-ultra-premium-collection-night-30th-celebration": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-23T12:52:15+00:00",
-   "price": 182.54,
+   "last_change": "2026-12-23T13:07:45+00:00",
+   "price": 182.56,
    "product": "Ultra-Premium Collection",
    "shop": "Zatu",
    "title": "Pokémon TCG: Ultra Premium Collection - Night 30th Celebration"
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-23T12:52:15+00:00"
+ "updated": "2026-12-23T13:07:45+00:00"
 }
