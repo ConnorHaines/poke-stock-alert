@@ -660,8 +660,8 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-23T12:52:09+00:00",
-   "price": 531.0,
+   "last_change": "2026-12-23T15:09:08+00:00",
+   "price": 530.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
    "title": "Pokemon TCG 30th Anniversary Ultra Premium Collection - Day/Espeon"
@@ -732,8 +732,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-20T19:49:08+00:00",
-   "price": 107.0,
+   "last_change": "2026-12-23T15:09:08+00:00",
+   "price": 106.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: 30th Celebration Figure Collection — Mew"
@@ -741,8 +741,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-20T19:49:08+00:00",
-   "price": 107.0,
+   "last_change": "2026-12-23T15:09:08+00:00",
+   "price": 106.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG: Figure Collection — Mewtwo — 30th Celebration"
@@ -777,8 +777,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-elite-trainer-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-23T14:42:02+00:00",
-   "price": 139.44,
+   "last_change": "2026-12-23T15:09:36+00:00",
+   "price": 139.34,
    "product": "Elite Trainer Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Elite Trainer Box"
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-23T15:06:42+00:00"
+ "updated": "2026-12-23T15:09:36+00:00"
 }
