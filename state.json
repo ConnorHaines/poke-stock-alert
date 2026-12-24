@@ -777,8 +777,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-elite-trainer-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T04:31:50+00:00",
-   "price": 240.7,
+   "last_change": "2026-12-24T05:10:28+00:00",
+   "price": 240.71,
    "product": "Elite Trainer Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Elite Trainer Box"
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-24T05:06:44+00:00"
+ "updated": "2026-12-24T05:10:28+00:00"
 }
