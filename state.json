@@ -696,7 +696,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-binder-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-24T12:07:02+00:00",
+   "last_change": "2026-12-24T12:47:05+00:00",
    "price": 94.0,
    "product": "Binder Collection",
    "shop": "Titan Cards",
@@ -982,9 +982,10 @@
    "flagged": false
   },
   "Zatu": {
-   "fails": 0,
-   "flagged": false
+   "fails": 1,
+   "flagged": false,
+   "last_error": "Blocked: HTTP 403"
   }
  },
- "updated": "2026-12-24T12:08:33+00:00"
+ "updated": "2026-12-24T12:47:05+00:00"
 }
