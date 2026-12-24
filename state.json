@@ -696,8 +696,8 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-binder-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-24T04:31:41+00:00",
-   "price": 134.0,
+   "last_change": "2026-12-24T05:26:28+00:00",
+   "price": 93.0,
    "product": "Binder Collection",
    "shop": "Titan Cards",
    "title": "Pokémon TCG 30th Celebration Binder Collection"
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-24T05:10:28+00:00"
+ "updated": "2026-12-24T05:26:28+00:00"
 }
