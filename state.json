@@ -777,8 +777,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-elite-trainer-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T07:16:42+00:00",
-   "price": 139.69,
+   "last_change": "2026-12-24T08:10:07+00:00",
+   "price": 139.72,
    "product": "Elite Trainer Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Elite Trainer Box"
@@ -786,8 +786,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-greninja-ex-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T07:16:42+00:00",
-   "price": 37.6,
+   "last_change": "2026-12-24T08:10:07+00:00",
+   "price": 37.61,
    "product": "ex Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Greninja ex Box"
@@ -894,8 +894,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-30th-celebration-sylveon-ex-box": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T07:16:42+00:00",
-   "price": 37.6,
+   "last_change": "2026-12-24T08:10:07+00:00",
+   "price": 37.61,
    "product": "ex Box",
    "shop": "Zatu",
    "title": "Pokemon TCG: 30th Celebration - Sylveon ex Box"
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-24T08:06:37+00:00"
+ "updated": "2026-12-24T08:10:07+00:00"
 }
