@@ -903,8 +903,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-battle-deck-30th-celebration-victini": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T04:31:50+00:00",
-   "price": 37.01,
+   "last_change": "2026-12-24T05:06:44+00:00",
+   "price": 37.02,
    "product": "Battle Deck",
    "shop": "Zatu",
    "title": "Pokémon TCG: Battle Deck- 30th Celebration - Victini"
@@ -912,8 +912,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-battle-deck-30th-celebration-zeraora": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T04:31:50+00:00",
-   "price": 37.01,
+   "last_change": "2026-12-24T05:06:44+00:00",
+   "price": 37.02,
    "product": "Battle Deck",
    "shop": "Zatu",
    "title": "Pokémon TCG: Battle Deck - 30th Celebration - Zeraora"
@@ -948,8 +948,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-ultra-premium-collection-day-30th-celebration": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T04:31:50+00:00",
-   "price": 314.76,
+   "last_change": "2026-12-24T05:06:44+00:00",
+   "price": 314.77,
    "product": "Ultra-Premium Collection",
    "shop": "Zatu",
    "title": "Pokémon TCG: Ultra Premium Collection - Day 30th Celebration"
@@ -957,8 +957,8 @@
   "https://www.zatu.co.uk/products/pokemon-tcg-ultra-premium-collection-night-30th-celebration": {
    "alertable": false,
    "available": false,
-   "last_change": "2026-12-24T04:31:50+00:00",
-   "price": 314.76,
+   "last_change": "2026-12-24T05:06:44+00:00",
+   "price": 314.77,
    "product": "Ultra-Premium Collection",
    "shop": "Zatu",
    "title": "Pokémon TCG: Ultra Premium Collection - Night 30th Celebration"
@@ -986,5 +986,5 @@
    "flagged": false
   }
  },
- "updated": "2026-12-24T04:31:50+00:00"
+ "updated": "2026-12-24T05:06:44+00:00"
 }
