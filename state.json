@@ -982,10 +982,10 @@
    "flagged": false
   },
   "Zatu": {
-   "fails": 66,
+   "fails": 71,
    "flagged": true,
    "last_error": "Blocked: HTTP 403"
   }
  },
- "updated": "2026-12-25T19:56:11+00:00"
+ "updated": "2026-12-25T23:49:17+00:00"
 }
