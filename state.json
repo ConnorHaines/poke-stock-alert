@@ -443,8 +443,8 @@
   },
   "https://totalcards.net/products/pokemon-30th-celebration-elite-trainer-box": {
    "alertable": false,
-   "available": false,
-   "last_change": "2026-12-29T10:30:21+00:00",
+   "available": true,
+   "last_change": "2026-12-29T13:48:14+00:00",
    "price": 91.63,
    "product": "Elite Trainer Box",
    "shop": "Total Cards",
@@ -991,10 +991,10 @@
    "flagged": false
   },
   "Zatu": {
-   "fails": 65,
+   "fails": 83,
    "flagged": true,
    "last_error": "Blocked: HTTP 403"
   }
  },
- "updated": "2026-12-29T10:30:21+00:00"
+ "updated": "2026-12-29T13:48:14+00:00"
 }
