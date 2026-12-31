@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T09:07:22+00:00",
+   "last_change": "2026-12-31T09:49:35+00:00",
    "price": 529.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -759,7 +759,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-poster-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T09:07:22+00:00",
+   "last_change": "2026-12-31T09:49:35+00:00",
    "price": 67.0,
    "product": "Poster Collection",
    "shop": "Titan Cards",
@@ -991,10 +991,10 @@
    "flagged": false
   },
   "Zatu": {
-   "fails": 130,
+   "fails": 129,
    "flagged": true,
    "last_error": "Blocked: HTTP 403"
   }
  },
- "updated": "2026-12-31T09:07:22+00:00"
+ "updated": "2026-12-31T09:49:35+00:00"
 }
