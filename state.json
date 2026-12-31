@@ -660,7 +660,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-anniversary-ultra-premium-collection-day-espeon": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T03:26:17+00:00",
+   "last_change": "2026-12-31T04:21:14+00:00",
    "price": 529.0,
    "product": "Ultra-Premium Collection",
    "shop": "Titan Cards",
@@ -678,7 +678,7 @@
   "https://www.titancards.co.uk/products/pokemon-30th-celebration-english-booster-pack-5-cards": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T03:26:17+00:00",
+   "last_change": "2026-12-31T04:21:14+00:00",
    "price": 12.0,
    "product": "Booster Pack",
    "shop": "Titan Cards",
@@ -696,7 +696,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-binder-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T03:26:17+00:00",
+   "last_change": "2026-12-31T04:21:14+00:00",
    "price": 93.0,
    "product": "Binder Collection",
    "shop": "Titan Cards",
@@ -732,7 +732,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T03:26:17+00:00",
+   "last_change": "2026-12-31T04:21:14+00:00",
    "price": 106.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
@@ -741,7 +741,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T03:26:17+00:00",
+   "last_change": "2026-12-31T04:21:14+00:00",
    "price": 106.0,
    "product": "Figure Collection",
    "shop": "Titan Cards",
@@ -759,7 +759,7 @@
   "https://www.titancards.co.uk/products/pokemon-tcg-30th-celebration-poster-collection": {
    "alertable": false,
    "available": true,
-   "last_change": "2026-12-31T03:26:17+00:00",
+   "last_change": "2026-12-31T04:21:14+00:00",
    "price": 67.0,
    "product": "Poster Collection",
    "shop": "Titan Cards",
@@ -996,5 +996,5 @@
    "last_error": "Blocked: HTTP 403"
   }
  },
- "updated": "2026-12-31T03:26:17+00:00"
+ "updated": "2026-12-31T04:21:14+00:00"
 }
